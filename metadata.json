@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Press",
+  "description": "Digital business ebooks, operational playbooks, and executive toolkits with instant global licensing and multi-currency delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
